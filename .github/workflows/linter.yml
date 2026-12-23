@@ -33,7 +33,7 @@ jobs:
       # Super-Linter v9.0.0 bundles golangci-lint 2.13.2, which cannot read
       # Go 1.27 export data. Run the same module-aware check with a current tool.
       - name: Lint Go modules
-        uses: golangci/golangci-lint-action@ba0d7d2ec06a0ea1cb5fa41b2e4a3ab91d21278a # v9.3.0
+        uses: golangci/golangci-lint-action@7ea8a6a1a5d2fe712d3dd4b2c555144a110eb5b6 # v10.0.0
         with:
           version: latest
           args: --timeout=30m --config=./.golangci.yml --fix=false
